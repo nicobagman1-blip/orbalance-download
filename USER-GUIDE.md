@@ -5,7 +5,7 @@ balance, a monthly budget, your loans, and graphs of where the money goes. It ru
 at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
 screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.3.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.4.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -208,19 +208,32 @@ expenses and income, how often each one comes and when it comes next.
 
 <img src="images/budget.jpg" width="260" alt="The Budget tab">
 
-The Budget tab shows how much each category can still have this month.
+The Budget tab gives each expense category a budget for this month and shows what is left of it.
 
-1. **Money to plan with** = your balance now + income still coming this month − bills still to pay
-   this month.
-2. Each expense category gets a **percentage** of that money, and the page shows what that comes
-   to in euros. Under each category: what you've spent there this month, and bills still to pay
-   there (already taken off the money to plan with).
-3. The first time, the percentages are suggestions from common budgeting guidelines. Write over
+1. **This month's income** is all the income dated this month: what has come in and what is still
+   coming (upcoming income). With no income entered for the month yet, every budget is 0 € and the
+   page says so.
+2. Each expense category gets a **percentage** of that income: its **budget** for the month, shown
+   in euros next to the percentage.
+3. Under each category: what you've **spent** there this month, what is **still to pay** there
+   (upcoming bills up to the end of the month, overdue ones included), and what is **left**:
+   budget − spent − still to pay. When that goes below zero it says **Over by** and the amount, in
+   red. Subcategories count in their category, and Savings & investing and Loans have budgets like
+   the rest.
+4. The first time, the percentages are suggestions from common budgeting guidelines. Write over
    any of them and tap **Save**. If they don't add up to 100 %, the page says so, but you can still
    save them.
 
-**Amount to split** starts at the money to plan with. Type another amount to try it out, like a
-calculator; only the percentages are saved.
+**New percentages count from this month on.** Earlier months keep the percentages they had, so
+changing them today doesn't change last month's budgets.
+
+**Amount to split** starts at this month's income. Type another amount to try it out, like a
+calculator: the budgets and what is left change as you type; only the percentages are saved.
+
+**Is the money there?** At the bottom, the **money to plan with** (your balance now + income still
+coming this month − bills still to pay this month) is set against what **your categories still
+have**. When the categories still have more than the money to plan with, a warning says by how
+much: some categories are over, income is late, or the month started below zero.
 
 ## Graphs
 
@@ -400,7 +413,8 @@ Not built yet (on the list for later):
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
-- More budget tools: carrying unused money over, savings goals, budget against what was spent.
+- More budget tools: a graph of budget against what was spent, carrying what's left over to next
+  month, setting a bit aside each month for yearly bills, and savings goals.
 - A copy of the backups in the cloud, and running on a separate home server.
 - Finnish screens.
 
@@ -421,7 +435,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.3.0.exe`.
+   `Orbalance-1.4.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -457,7 +471,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.4.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.5.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -618,6 +632,18 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.4.0: A budget for each month
+
+- Each category's **budget** is now its percentage of **this month's income** (what came in and
+  what is still coming), not of the money to plan with.
+- Each category shows what was **spent**, what is **still to pay**, and what is **left**, or
+  **Over by** and the amount when it's gone over.
+- **New percentages count from the month you save them**; earlier months keep theirs. The
+  percentages you had already saved count for every month before.
+- The money to plan with is still on the page, as a check: it warns when your categories still have
+  more than that.
+- See [Budget](#budget).
 
 ## 1.3.0: What's left on your loans
 
