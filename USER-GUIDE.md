@@ -5,7 +5,7 @@ balance, a monthly budget, your loans, and graphs of where the money goes. It ru
 at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
 screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.2.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.3.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -246,21 +246,59 @@ numbers.
 
 ## Loans
 
+<p>
+<img src="images/loans.jpg" width="260" alt="The Loans page">
 <img src="images/loan.jpg" width="260" alt="A loan's page">
+</p>
 
-For a student loan, car loan or mortgage. Each loan keeps its interest rates and adds up what you've
-paid back.
+For a student loan, car loan or mortgage. Each loan works out what's left to pay from its interest
+rates and payments, and how much of what you've paid went to interest.
 
+- **The Loans page** shows what's left on each loan, and on all of them together at the top. A loan
+  Orbalance can't work out yet says **Not known**; a paid-off loan says **Paid off** and goes last.
 - **Add loan:** a name, its category under Loans (where its repayments go), the lender, and
-  optionally the amount borrowed, the start date, the interest rate and a note. If it's the only
-  loan in its category, the payments already in that category are linked to it.
+  optionally the amount borrowed, the start date, a fee per payment, what's left to pay today (from
+  the bank), the interest rate and a note. If it's the only loan in its category, the payments
+  already in that category are linked to it.
 - **Repayments** are ordinary expenses in a Loans category. On the expense, choose the loan; if the
-  category has only one loan, it is chosen for you.
-- **The loan's page** shows the rate now, the amount borrowed, what you've paid back (in how many
-  payments) and the newest twelve payments.
+  category has only one loan, it is chosen for you. Only paid ones count, not upcoming ones.
+- **The loan's page** shows:
+  - **Left to pay:** what is owed on the loan itself, like the bank shows it. The small line under it
+    is the interest built up since the last payment, which the next payment pays.
+  - When it will be **paid off** if you keep paying the same: the repeating entry in the loan's
+    category, or else the newest payment once a month, with the rates you've entered (announced ones
+    too). If a payment doesn't even cover the interest, it says the loan isn't getting smaller.
+  - **Interest paid**, in all and this year, and **Fees paid** if the loan has a fee.
+  - The rate now, the amount borrowed, what you've paid back, and the newest twelve payments, each
+    with how it was split, such as "21,64 € interest · 98,36 € off the loan".
+  - **What was left:** a graph of what was left at the end of each month, with **Show as table**.
 - **Interest rates:** when the rate changes, add the new one with the day it starts. Earlier rates
-  stay as history, and a rate announced ahead of time shows as **Coming**.
-- Deleting a loan deletes its rates; its payments stay as ordinary expenses.
+  stay as history, and a rate announced ahead of time shows as **Coming**. A loan without any rate
+  counts as interest-free.
+- Deleting a loan deletes its rates and balances from the bank; its payments stay as ordinary
+  expenses.
+
+### How what's left is worked out
+
+<img src="images/loan-graph.jpg" width="260" alt="What was left, and a balance from the bank">
+
+- What is still owed builds interest every day at that day's rate: the amount × the rate ÷ 365.
+- Each paid payment first pays the loan's fee (if it has one), then the interest built up since the
+  payment before, and the rest lowers what's left. When a payment is too small for the interest, the
+  rest of the interest is added to the loan.
+- **Balances from the bank:** on the loan's page, add what the bank says is left, with its day (from
+  the bank's app or a statement). It replaces Orbalance's own figure at the end of that day, after
+  that day's payment, so small differences, such as the bank's own way of counting days, don't pile
+  up. Adding one now and then keeps the figures close to the bank's. It's most exact on the day of a
+  payment.
+- **Where it starts:** Orbalance needs a figure to start from: the amount borrowed with its start
+  date, or a balance from the bank. When there are several, it starts from the newest one on or
+  before the day of the first payment linked to the loan. So if you started using Orbalance long
+  after taking the loan, add the bank's balance from just before your first payment in Orbalance.
+  Without any figure, the loan's page asks for one.
+- These are Orbalance's own estimates: the bank's figures are the ones that count.
+- Loan payments still count whole as spent everywhere else in Orbalance: the Overview, Budget and
+  Graphs don't split off the interest.
 
 ## Categories
 
@@ -359,7 +397,6 @@ Things Orbalance doesn't do, on purpose or because of how it's built:
 
 Not built yet (on the list for later):
 
-- Keeping track of what's left to pay on a loan, and the interest paid.
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
@@ -384,7 +421,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.2.0.exe`.
+   `Orbalance-1.3.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -420,7 +457,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.3.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.4.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -581,6 +618,18 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.3.0: What's left on your loans
+
+- **Left to pay** on each loan, worked out from its interest rates and the payments linked to it,
+  and on all loans together at the top of the Loans page. Paid-off loans say so and go last.
+- **Interest paid** and **fees paid**, and how each payment was split between the fee, the interest
+  and the loan itself.
+- **When it will be paid off** at the pace you're paying, and a graph of what was left at the end of
+  each month.
+- **Balances from the bank** on a loan's page keep the figures in line with the bank's. Add loan has
+  an optional **Left to pay today** for the same, and a loan can have a **fee per payment**.
+- See [How what's left is worked out](#how-whats-left-is-worked-out).
 
 ## 1.2.0: The ready-made download
 
