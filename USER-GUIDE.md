@@ -5,7 +5,7 @@ balance, a monthly budget, your loans, and graphs of where the money goes. It ru
 at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
 screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.4.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.5.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -240,22 +240,29 @@ much: some categories are over, income is late, or the month started below zero.
 <p>
 <img src="images/graphs.jpg" width="260" alt="Income and spending graph">
 <img src="images/graphs-categories.jpg" width="260" alt="Spending by category">
+<img src="images/graphs-budget.jpg" width="260" alt="Budget and spent">
 </p>
 
-Five graphs, for the month at the top of the page (the arrows change it). Graphs over time cover
+Six graphs, for the month at the top of the page (the arrows change it). Graphs over time cover
 the twelve months up to that month.
 
 1. **Income and spending:** each month's income next to what was spent and saved, with what was
    left over as a line.
 2. **Savings & investing:** everything put into savings so far, month by month.
-3. **Spending by category:** the month's spending per category. Tap a category to see its
+3. **Budget and spent:** each category's budget for the month (see [Budget](#budget)) next to what
+   was paid there. The light bar is the budget, the darker bar what was paid, and a thin upright
+   line marks where the budget ends. A category that went over says **Over by** and the amount.
+   Upcoming bills don't count here until they are paid. For a month that is over, the budgets come
+   from the income that came in, with the percentages that counted that month.
+4. **Spending by category:** the month's spending per category. Tap a category to see its
    subcategories.
-4. **Top recipients:** the ten shops, companies and people you paid the most in the twelve months.
-5. **One category over time:** pick a category and see its spending month by month.
+5. **Top recipients:** the ten shops, companies and people you paid the most in the twelve months.
+6. **One category over time:** pick a category and see its spending month by month. For a
+   category with a budget (not a subcategory), its budget each month is a line over the bars.
 
-**Spending shown: All / Mandatory / Optional** changes the three spending graphs, so you can see,
-for example, only what you could cut back on. Every graph has **Show as table**, with the exact
-numbers.
+**Spending shown: All / Mandatory / Optional** changes the three spending graphs under it, so you
+can see, for example, only what you could cut back on. Every graph has **Show as table**, with the
+exact numbers.
 
 ## Loans
 
@@ -413,8 +420,8 @@ Not built yet (on the list for later):
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
-- More budget tools: a graph of budget against what was spent, carrying what's left over to next
-  month, setting a bit aside each month for yearly bills, and savings goals.
+- More budget tools: carrying what's left over to next month, setting a bit aside each month for
+  yearly bills, and savings goals.
 - A copy of the backups in the cloud, and running on a separate home server.
 - Finnish screens.
 
@@ -435,7 +442,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.4.0.exe`.
+   `Orbalance-1.5.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -471,7 +478,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.5.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.6.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -632,6 +639,13 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.5.0: Budget and spent
+
+- A new graph on the Graphs tab, **Budget and spent**: each category's budget for the month next
+  to what was paid there, with **Over by** and the amount where it went over, and Show as table.
+- **One category over time** shows the category's budget each month as a line.
+- See [Graphs](#graphs).
 
 ## 1.4.0: A budget for each month
 
