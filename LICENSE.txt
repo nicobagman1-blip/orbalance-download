@@ -1,0 +1,16 @@
+Orbalance licence
+
+Orbalance is free. You may install it, use it, and pass the installer on to others, unchanged and free
+of charge.
+
+You may not sell Orbalance, charge anyone for it, or include it in anything that is sold.
+
+Orbalance is provided "as is", without any warranty of any kind. It may contain mistakes. Nobody who
+made it is liable for any loss or damage that comes from using it, including lost or wrong data.
+Orbalance makes daily backups, but keep an eye on them (see the user guide, "Backups").
+
+Orbalance includes other people's work, each under its own licence:
+- Java from Oracle (the Java runtime inside the app), under the Oracle No-Fee Terms and Conditions.
+  Its licence files are in the installed app's "runtime\legal" folder.
+- Spring Boot, Spring Security, Thymeleaf, Flyway, the SQLite JDBC driver and Chart.js, all
+  open-source software.
