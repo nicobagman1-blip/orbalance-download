@@ -5,7 +5,7 @@ balance, a monthly budget, your loans, and graphs of where the money goes. It ru
 at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
 screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.5.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.6.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -227,6 +227,18 @@ The Budget tab gives each expense category a budget for this month and shows wha
 **New percentages count from this month on.** Earlier months keep the percentages they had, so
 changing them today doesn't change last month's budgets.
 
+**Carry over.** Each category has a **Carry over** switch, off at first. Turn it on and tap
+**Save**, and what the category has left at the end of the month is added to its budget the next
+month; going over takes it off next month's instead. Under the category it says, for example,
+**+52,10 € carried over**, and what is left counts it.
+
+- It starts with this month's leftover, so the first amount carried over shows next month.
+- It keeps adding up month after month while the switch is on.
+- Only what was paid counts. A bill that is still unpaid at the end of the month isn't taken off
+  what is carried over; it stays under **still to pay** until you pay it.
+- Turning the switch off drops what was carried. Turning it on again starts afresh from that month.
+- The **Budget and spent** graph and the budget line on the Graphs tab count it too.
+
 **Amount to split** starts at this month's income. Type another amount to try it out, like a
 calculator: the budgets and what is left change as you type; only the percentages are saved.
 
@@ -253,7 +265,8 @@ the twelve months up to that month.
    was paid there. The light bar is the budget, the darker bar what was paid, and a thin upright
    line marks where the budget ends. A category that went over says **Over by** and the amount.
    Upcoming bills don't count here until they are paid. For a month that is over, the budgets come
-   from the income that came in, with the percentages that counted that month.
+   from the income that came in, with the percentages that counted that month. With **Carry over**
+   on, the budget includes what was carried over.
 4. **Spending by category:** the month's spending per category. Tap a category to see its
    subcategories.
 5. **Top recipients:** the ten shops, companies and people you paid the most in the twelve months.
@@ -420,8 +433,7 @@ Not built yet (on the list for later):
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
-- More budget tools: carrying what's left over to next month, setting a bit aside each month for
-  yearly bills, and savings goals.
+- More budget tools: setting a bit aside each month for yearly bills, and savings goals.
 - A copy of the backups in the cloud, and running on a separate home server.
 - Finnish screens.
 
@@ -442,7 +454,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.5.0.exe`.
+   `Orbalance-1.6.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -478,7 +490,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.6.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.7.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -639,6 +651,15 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.6.0: Carry over
+
+- Each category on the Budget tab has a **Carry over** switch, off at first. With it on, what the
+  category has left at the end of the month adds to its budget the next month, and going over takes
+  it off.
+- It counts from the month you turn it on. Turning it off drops what was carried.
+- The graphs on the Graphs tab count it too.
+- See [Budget](#budget).
 
 ## 1.5.0: Budget and spent
 
