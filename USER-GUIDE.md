@@ -5,7 +5,7 @@ balance, a monthly budget, your loans, and graphs of where the money goes. It ru
 at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
 screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.6.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.7.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -203,6 +203,8 @@ expenses and income, how often each one comes and when it comes next.
   Entries already paid never change.
 - **To stop one**, give it a last date: it stays in the list as Ended. **Deleting** one also deletes
   its upcoming entries that aren't confirmed yet; paid ones stay.
+- **An expense every 2 to 12 months**, like car insurance once a year, gets a bit set aside for it
+  each month on the Budget tab (see [Bills every 2 to 12 months](#bills-every-2-to-12-months)).
 
 ## Budget
 
@@ -217,9 +219,9 @@ The Budget tab gives each expense category a budget for this month and shows wha
    in euros next to the percentage.
 3. Under each category: what you've **spent** there this month, what is **still to pay** there
    (upcoming bills up to the end of the month, overdue ones included), and what is **left**:
-   budget − spent − still to pay. When that goes below zero it says **Over by** and the amount, in
-   red. Subcategories count in their category, and Savings & investing and Loans have budgets like
-   the rest.
+   budget − set aside − spent − still to pay. When that goes below zero it says **Over by** and the
+   amount, in red. Subcategories count in their category, and Savings & investing and Loans have
+   budgets like the rest.
 4. The first time, the percentages are suggestions from common budgeting guidelines. Write over
    any of them and tap **Save**. If they don't add up to 100 %, the page says so, but you can still
    save them.
@@ -239,12 +241,32 @@ month; going over takes it off next month's instead. Under the category it says,
 - Turning the switch off drops what was carried. Turning it on again starts afresh from that month.
 - The **Budget and spent** graph and the budget line on the Graphs tab count it too.
 
+### Bills every 2 to 12 months
+
+A repeating expense that comes every 2 to 12 months, like car insurance once a year or water every
+3 months, gets a bit set aside for it each month, so the money is there when the bill comes. Nothing
+to switch on: every such repeating entry gets it.
+
+- **It comes from the bill's own category.** A car insurance of 480 € a year in Car › Insurance sets
+  aside 40 € a month from Car's budget. Under Car it says, for example, **Set aside for Car
+  insurance, due March 2027: 40,00 € a month · 360,00 € so far**, and what is left counts the 40 €.
+- **The bill is paid from what was set aside**, not from that month's budget: when it comes it
+  doesn't count as spent or still to pay in its category.
+- **A bill added late** is spread over the months left before it, its own month included: added in
+  December and due in March, 480 € is 120 € a month for four months, and 40 € a month after that.
+  The same goes for repeating entries you had before version 1.7.0: they count from the month you
+  updated.
+- **What is set aside so far is kept apart:** it is taken off the money to plan with at the bottom
+  of the page (**Set aside for bills still to come**).
+- **A yearly cost without a bill**, like Christmas presents or a holiday, doesn't happen by itself:
+  add a repeating entry for it every 12 months, and it gets a bit set aside like the rest.
+
 **Amount to split** starts at this month's income. Type another amount to try it out, like a
 calculator: the budgets and what is left change as you type; only the percentages are saved.
 
 **Is the money there?** At the bottom, the **money to plan with** (your balance now + income still
-coming this month − bills still to pay this month) is set against what **your categories still
-have**. When the categories still have more than the money to plan with, a warning says by how
+coming this month − bills still to pay this month − what is set aside for bills still to come) is
+set against what **your categories still have**. When the categories still have more than the money to plan with, a warning says by how
 much: some categories are over, income is late, or the month started below zero.
 
 ## Graphs
@@ -266,7 +288,8 @@ the twelve months up to that month.
    line marks where the budget ends. A category that went over says **Over by** and the amount.
    Upcoming bills don't count here until they are paid. For a month that is over, the budgets come
    from the income that came in, with the percentages that counted that month. With **Carry over**
-   on, the budget includes what was carried over.
+   on, the budget includes what was carried over. Money set aside for a bill every 2 to 12 months
+   counts as paid in the month it is set aside, and the bill itself doesn't count again.
 4. **Spending by category:** the month's spending per category. Tap a category to see its
    subcategories.
 5. **Top recipients:** the ten shops, companies and people you paid the most in the twelve months.
@@ -433,7 +456,7 @@ Not built yet (on the list for later):
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
-- More budget tools: setting a bit aside each month for yearly bills, and savings goals.
+- More budget tools: savings goals.
 - A copy of the backups in the cloud, and running on a separate home server.
 - Finnish screens.
 
@@ -454,7 +477,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.6.0.exe`.
+   `Orbalance-1.7.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -490,7 +513,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.7.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.8.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -651,6 +674,18 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.7.0: Bills every 2 to 12 months
+
+- A repeating expense every 2 to 12 months, like car insurance once a year, gets a bit set aside for
+  it each month from its category's budget, and the bill is paid from that, not from the month's
+  budget.
+- Under the category: what is set aside a month and so far. What is set aside so far is taken off
+  the money to plan with.
+- A bill added late is spread over the months left before it. Repeating entries you already had
+  count from the month you update.
+- For a yearly cost like Christmas presents, add a repeating entry every 12 months.
+- See [Bills every 2 to 12 months](#bills-every-2-to-12-months).
 
 ## 1.6.0: Carry over
 
