@@ -1,11 +1,11 @@
 # Orbalance user guide
 
 Orbalance is a personal budgeting app. It keeps your income and expenses, your repeating bills, a
-balance, a monthly budget, your loans, and graphs of where the money goes. It runs on one Windows PC
-at home, and everyone opens it in the browser: on that PC, or on their phone as an app on the home
-screen. Everyone in the family can have their own login, and each person sees only their own data.
+balance, a monthly budget with savings goals, your loans, and graphs of where the money goes. It
+runs on one Windows PC at home, and everyone opens it in the browser: on that PC, or on their phone
+as an app on the home screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.7.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.8.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -211,6 +211,7 @@ expenses and income, how often each one comes and when it comes next.
 <img src="images/budget.jpg" width="260" alt="The Budget tab">
 
 The Budget tab gives each expense category a budget for this month and shows what is left of it.
+At the bottom are your [savings goals](#savings-goals).
 
 1. **This month's income** is all the income dated this month: what has come in and what is still
    coming (upcoming income). With no income entered for the month yet, every budget is 0 € and the
@@ -264,10 +265,34 @@ to switch on: every such repeating entry gets it.
 **Amount to split** starts at this month's income. Type another amount to try it out, like a
 calculator: the budgets and what is left change as you type; only the percentages are saved.
 
-**Is the money there?** At the bottom, the **money to plan with** (your balance now + income still
-coming this month − bills still to pay this month − what is set aside for bills still to come) is
-set against what **your categories still have**. When the categories still have more than the money to plan with, a warning says by how
-much: some categories are over, income is late, or the month started below zero.
+**Is the money there?** Under the categories, the **money to plan with** (your balance now + income
+still coming this month − bills still to pay this month − what is set aside for bills still to come)
+is set against what **your categories still have**. When the categories still have more than the
+money to plan with, a warning says by how much: some categories are over, income is late, or the
+month started below zero.
+
+### Savings goals
+
+At the bottom of the Budget tab, **Savings goals** shows what you are saving towards, like a holiday
+or a rainy-day fund, each with a bar of how far it has come: for example **600,00 € of 1 500,00 €**.
+
+- **Each goal has its own subcategory** of Savings & investing, with the goal's name. What you pay
+  into that subcategory counts towards the goal (only what is paid; a refund there lowers it).
+- **Add goal** asks what it is for: a subcategory of Savings & investing that has no goal yet, or
+  **New goal**, which makes the subcategory with the name you type. Then the **target**, and
+  optionally a date (**By**) and what you had **already saved** before your payments in Orbalance.
+- **With a date**, the goal says how much to save each month to get there, for example **By 30 June
+  2027: 128,58 € a month to get there**. The months are this month up to the date's month, both
+  included, and the amount is worked out from what was saved at the start of this month, so paying
+  this month's part doesn't change it.
+- When the goals with a date need more each month than the **Savings & investing** budget, a
+  warning says so.
+- **Reached** shows once what is saved is at least the target. The goal stays until you remove it.
+- When the date passes first, it says so, for example **30 June 2027 passed: 340,00 € short**. Tap
+  the goal to give it a new date.
+- **Tap a goal** to change its target, date or what was already saved, or to **Remove** it.
+  Removing a goal keeps its subcategory and the payments in it. To rename a goal, rename its
+  subcategory on the Categories page.
 
 ## Graphs
 
@@ -441,7 +466,8 @@ Things Orbalance doesn't do, on purpose or because of how it's built:
 - **Euros only**, and at most **1 000 000 €** in one entry.
 - **Name lengths:** categories, loans, repeating entries and logins up to 40 characters; names on the
   Names list up to 60; notes up to 200; tags up to 30 characters and 10 per entry.
-- **A subcategory can't have subcategories**, and a repeating entry comes at most every 12 months.
+- **A subcategory can't have subcategories**, a repeating entry comes at most every 12 months, and
+  each subcategory of Savings & investing has at most one savings goal.
 - **Categories and names can't be deleted**, only hidden (categories) or renamed.
 - **Search shows the newest 200 matches** at most.
 - **The PC must be on** for anything except browsing kept pages and adding entries on the phone.
@@ -456,7 +482,6 @@ Not built yet (on the list for later):
 - Separate accounts (bank account, card, cash) with their own balances and transfers.
 - Splitting one receipt across several categories.
 - Tracking investments' value over time.
-- More budget tools: savings goals.
 - A copy of the backups in the cloud, and running on a separate home server.
 - Finnish screens.
 
@@ -477,7 +502,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.7.0.exe`.
+   `Orbalance-1.8.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -513,7 +538,7 @@ the home network or the internet can reach it directly.
 
 ## Updating to a new version
 
-When a newer version is out, your Account page says so ("Orbalance 1.8.0 is available"), with a link
+When a newer version is out, your Account page says so ("Orbalance 1.9.0 is available"), with a link
 to it. Orbalance looks at the download page once a day for this; nothing of yours is sent.
 
 1. Quit Orbalance: right-click its icon next to the clock, then **Quit**.
@@ -674,6 +699,17 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.8.0: Savings goals
+
+- A **Savings goals** section at the bottom of the Budget tab: what you are saving towards, with a
+  target, an optional date, and a bar of how far each goal has come.
+- Each goal has its own subcategory of Savings & investing; what you pay into it counts towards
+  the goal. **Add goal** can make the subcategory for you.
+- With a date, a goal says how much to save each month to get there, and the page warns when the
+  goals need more than the Savings & investing budget.
+- A reached goal says **Reached**; a goal whose date passed says how much is short.
+- See [Savings goals](#savings-goals).
 
 ## 1.7.0: Bills every 2 to 12 months
 
