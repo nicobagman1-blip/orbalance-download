@@ -5,7 +5,7 @@ balance, a monthly budget with savings goals, your loans, and graphs of where th
 runs on one Windows PC at home, and everyone opens it in the browser: on that PC, or on their phone
 as an app on the home screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.8.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.9.0**. The version you have is at the bottom of your Account page.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -113,7 +113,9 @@ Tap **Finish setup** when you're done. You can change the starting balance later
 
 The menu is at the top of every page. On a phone it shows in two rows of four:
 **Overview**, **New entry**, **Past entries**, **Budget**, **Graphs**, **Loans**, **Categories**
-and **Names**. Your name at the top right opens your **Account** page.
+and **Names**. Your name at the top right opens your **Account** page. The person who runs
+Orbalance also sees **Vikora** next to it, which opens Vikora, the calendar app that runs beside
+Orbalance on the same PC.
 
 ## Overview
 
@@ -424,6 +426,19 @@ Your name at the top right of every page opens it.
 The person who runs Orbalance also has links to the **Family** and **Backups** pages here, and sees
 when a newer version is out (see [Updating to a new version](#updating-to-a-new-version)).
 
+### Bills in your calendar
+
+**Make a link** gives a secret link with your repeating bills' **names and due dates, never their
+amounts**. Paste it into **Vikora** (Settings → Bills from Orbalance), the calendar app that can
+run beside Orbalance on the same PC: your bills then show in its **Bills** calendar, and in Google
+Calendar on your phone, each reminding you the day before.
+
+- It lists your repeating expenses (not income) from last month to a year ahead. A bill you
+  **skip** in Past entries is taken out, and one you move to another day moves.
+- Anyone who has the link can see your bills' names and dates, so keep it to yourself.
+- **New link** makes the old one stop working (paste the new one into Vikora). **Stop the link**
+  stops it for good, until you make a new one.
+
 ## How Orbalance counts
 
 - **Euros only**, stored to the cent, so totals are always exact.
@@ -502,7 +517,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.8.0.exe`.
+   `Orbalance-1.9.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -699,6 +714,14 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.9.0: Bills in your calendar
+
+- **Bills in your calendar** on your Account page: a secret link with your repeating bills' names
+  and due dates, never their amounts, for Vikora's Bills calendar. See
+  [Bills in your calendar](#bills-in-your-calendar).
+- **Vikora** at the top right, next to your name, opens Vikora, the calendar app beside Orbalance.
+  Only the person who runs Orbalance sees it.
 
 ## 1.8.0: Savings goals
 

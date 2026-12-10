@@ -15,7 +15,7 @@ their own login and sees only their own data.
 ## Install
 
 1. Under **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.8.0.exe`.
+   `Orbalance-1.9.0.exe`.
 2. Open it. Windows may say "Windows protected your PC", because Orbalance isn't signed by a known
    publisher: choose **More info**, then **Run anyway**.
 3. Follow the installer's steps. It needs no administrator rights and no Java: Orbalance brings its
