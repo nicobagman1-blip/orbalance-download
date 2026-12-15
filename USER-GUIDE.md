@@ -5,7 +5,11 @@ balance, a monthly budget with savings goals, your loans, and graphs of where th
 runs on one Windows PC at home, and everyone opens it in the browser: on that PC, or on their phone
 as an app on the home screen. Everyone in the family can have their own login, and each person sees only their own data.
 
-This guide is for **Orbalance 1.9.0**. The version you have is at the bottom of your Account page.
+This guide is for **Orbalance 1.11.0**. The version you have is at the bottom of your Account page.
+
+**Orbalance has moved into Arkora.** 1.11.0 is Orbalance's last version: it keeps working and your
+data stays on your PC, but there will be no more updates. The box at the top of the Overview says how
+to carry on in Arkora.
 
 - **Part 1** is for everyone who uses Orbalance.
 - **Part 2** is for the person who runs Orbalance on their PC and lets the others in.
@@ -113,9 +117,9 @@ Tap **Finish setup** when you're done. You can change the starting balance later
 
 The menu is at the top of every page. On a phone it shows in two rows of four:
 **Overview**, **New entry**, **Past entries**, **Budget**, **Graphs**, **Loans**, **Categories**
-and **Names**. Your name at the top right opens your **Account** page. The person who runs
-Orbalance also sees **Vikora** next to it, which opens Vikora, the calendar app that runs beside
-Orbalance on the same PC.
+and **Names**. Your name at the top right opens your **Account** page. **Arkora** next to it opens
+Arkora, the family hub on the same PC that Orbalance's money pages have moved into. Arkora has logins
+of its own: sign in there with your Arkora name and password.
 
 ## Overview
 
@@ -517,7 +521,7 @@ This part is for you if Orbalance runs on your PC. You are also the person who l
 
 1. Open Orbalance's download page, <https://github.com/nicobagman1-blip/orbalance-download>. Under
    **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.9.0.exe`.
+   `Orbalance-1.11.0.exe`.
 2. Open the download. Windows may say "Windows protected your PC", because Orbalance isn't signed by
    a known publisher. Choose **More info**, then **Run anyway**.
 3. Follow the installer's steps: Welcome, the licence (Orbalance is free, and comes as it is), then
@@ -714,6 +718,20 @@ address bar to go there.
 ---
 
 # What's new
+
+## 1.11.0: Orbalance has moved into Arkora
+
+- This is **Orbalance's last version**. It keeps working and your data stays on your PC, but there
+  will be no more updates.
+- A box at the top of the **Overview** says so for everyone, with the steps to carry on in Arkora:
+  open it and sign in with your Arkora login, choose **Orbalance** in its module switcher, and, for
+  the person who runs Orbalance, bring the bills over with **Import**. **Open Arkora** opens it.
+- **Arkora** at the top right replaces **Vikora**: Arkora took over from it.
+
+## 1.10.0: Vikora for everyone
+
+- **Vikora** at the top right is there for everyone signed in, not only for the person who runs
+  Orbalance. Vikora 2.0.0 has a login for each family member, like Orbalance.
 
 ## 1.9.0: Bills in your calendar
 
