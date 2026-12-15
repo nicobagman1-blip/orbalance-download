@@ -1,5 +1,8 @@
 # Orbalance
 
+**Orbalance is no longer updated.** Version 1.11.0 is the last one. It keeps working as it is, and
+your data stays on your PC.
+
 A personal budgeting app for a family: income and expenses, repeating bills, a balance, a monthly
 budget, loans, and graphs of where the money goes. It runs on one Windows PC at home, and everyone
 opens it in the browser: on that PC, or on their phone as an app on the home screen. Everyone has
@@ -15,7 +18,7 @@ their own login and sees only their own data.
 ## Install
 
 1. Under **Releases**, open the newest version and download its installer, such as
-   `Orbalance-1.9.0.exe`.
+   `Orbalance-1.11.0.exe`.
 2. Open it. Windows may say "Windows protected your PC", because Orbalance isn't signed by a known
    publisher: choose **More info**, then **Run anyway**.
 3. Follow the installer's steps. It needs no administrator rights and no Java: Orbalance brings its
